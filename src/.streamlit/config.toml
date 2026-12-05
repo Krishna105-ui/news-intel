@@ -1,0 +1,17 @@
+# Shared look for the desktop suite (same palette as Meeting Notes).
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#1f6f6b"
+backgroundColor = "#f6f4ef"
+secondaryBackgroundColor = "#ebe7de"
+textColor = "#1c1b19"
+font = "sans serif"
